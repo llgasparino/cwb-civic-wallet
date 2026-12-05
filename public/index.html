@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f7f6">
+    <meta name="description" content="Demonstração de uma interface para criar um passe Apple Wallet.">
+    <title>CWB Civic Wallet — demonstração</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="/" aria-label="CWB Civic Wallet, início">
+        <span class="wordmark-mark" aria-hidden="true">C</span>
+        <span>CWB <strong>Civic Wallet</strong></span>
+      </a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema">
+        <span aria-hidden="true">◐</span>
+        <span class="theme-label">Tema</span>
+      </button>
+    </header>
+
+    <main class="layout">
+      <section class="intro">
+        <p class="eyebrow">PROTÓTIPO · APPLE WALLET</p>
+        <h1>Seu passe.<br><span>No seu celular.</span></h1>
+        <p class="intro-copy">
+          Preencha os dados de demonstração e veja como um cartão digital pode ficar.
+          O passe é assinado no servidor e enviado diretamente para você.
+        </p>
+        <div class="notice" role="note">
+          <span class="notice-icon" aria-hidden="true">i</span>
+          <p>Este protótipo não é um serviço oficial do Hemepar nem substitui documentos, comprovantes ou orientações de saúde. Não informe dados médicos.</p>
+        </div>
+      </section>
+
+      <section class="builder" aria-label="Criar passe de demonstração">
+        <form id="pass-form">
+          <div class="form-heading">
+            <div>
+              <p class="eyebrow">PERSONALIZE</p>
+              <h2>Dados do passe</h2>
+            </div>
+            <span class="step-badge">01 / 02</span>
+          </div>
+
+          <label for="full-name">Nome do titular <span class="required">*</span></label>
+          <input id="full-name" name="fullName" type="text" autocomplete="name" maxlength="80" placeholder="Ex.: Maria da Silva" required>
+
+          <div class="form-row">
+            <div>
+              <label for="card-number">Número do cartão <span class="optional">opcional</span></label>
+              <input id="card-number" name="cardNumber" type="text" maxlength="40" placeholder="Ex.: CWB-0001">
+            </div>
+            <div>
+              <label for="expires-at">Validade <span class="optional">opcional</span></label>
+              <input id="expires-at" name="expiresAt" type="text" maxlength="30" placeholder="Ex.: 12/2026">
+            </div>
+          </div>
+
+          <label for="unit">Unidade <span class="optional">opcional</span></label>
+          <input id="unit" name="unit" type="text" maxlength="60" placeholder="Ex.: Curitiba">
+
+          <button class="submit-button" id="submit-button" type="submit">
+            <span>Gerar passe para Apple Wallet</span>
+            <span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+          <p class="privacy-note"><span aria-hidden="true">◈</span> Os dados são usados apenas para gerar este passe e não são armazenados pelo protótipo.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="preview-section" aria-label="Pré-visualização do passe">
+        <div class="preview-heading">
+          <div>
+            <p class="eyebrow">PRÉ-VISUALIZAÇÃO</p>
+            <h2>Assim pode ficar</h2>
+          </div>
+          <button class="flip-button" id="flip-button" type="button" aria-pressed="false">
+            <span aria-hidden="true">↻</span> Virar cartão
+          </button>
+        </div>
+
+        <div class="card-scene">
+          <div class="wallet-card" id="wallet-card">
+            <article class="card-face card-front">
+              <div class="card-topline">
+                <img src="/hemepar-logo.png" alt="" class="card-logo">
+                <span class="demo-label">DEMONSTRAÇÃO</span>
+              </div>
+              <div class="card-primary">
+                <p class="card-label">TITULAR</p>
+                <p class="card-name" id="preview-name">SEU NOME</p>
+              </div>
+              <div class="card-meta">
+                <div>
+                  <p class="card-label">CARTÃO</p>
+                  <p id="preview-number">—</p>
+                </div>
+                <div>
+                  <p class="card-label">UNIDADE</p>
+                  <p id="preview-unit">—</p>
+                </div>
+              </div>
+              <div class="card-bottomline">
+                <span>CWB CIVIC WALLET</span>
+                <span class="card-symbol" aria-hidden="true">✚</span>
+              </div>
+            </article>
+            <article class="card-face card-back">
+              <div class="back-stripe"></div>
+              <p class="card-label">INFORMAÇÕES</p>
+              <h3>CWB Civic Wallet</h3>
+              <dl>
+                <div>
+                  <dt>Validade</dt>
+                  <dd id="preview-expiry">—</dd>
+                </div>
+                <div>
+                  <dt>Sobre este passe</dt>
+                  <dd>Passe demonstrativo, sem validade oficial.</dd>
+                </div>
+              </dl>
+              <p class="back-disclaimer">Não é documento oficial e não comprova atendimento ou condição de saúde.</p>
+            </article>
+          </div>
+        </div>
+        <p class="preview-caption"><span class="live-dot" aria-hidden="true"></span> A prévia é atualizada enquanto você digita</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Um protótipo cívico, feito para explorar novas experiências digitais.</span>
+      <span>© CWB Civic Wallet · Demonstração</span>
+    </footer>
+  </body>
+</html>

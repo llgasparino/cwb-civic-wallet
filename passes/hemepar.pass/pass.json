@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.example.cwb-civic-wallet",
+  "teamIdentifier": "ABCDE12345",
+  "organizationName": "CWB Civic Wallet (demo)",
+  "description": "Passe demonstrativo para Apple Wallet",
+  "logoText": "HEMEPAR",
+  "foregroundColor": "rgb(255, 255, 255)",
+  "backgroundColor": "rgb(15, 118, 110)",
+  "labelColor": "rgb(204, 251, 241)",
+  "storeCard": {
+    "primaryFields": [],
+    "secondaryFields": [],
+    "auxiliaryFields": [],
+    "backFields": []
+  }
+}

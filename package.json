@@ -1,0 +1,25 @@
+{
+  "name": "cwb-civic-wallet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stateless Apple Wallet pass demo for CWB Civic Wallet",
+  "scripts": {
+    "assets:generate": "node scripts/generate-placeholder-assets.mjs",
+    "dev": "vercel dev",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "passkit-generator": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vercel/node": "^36.0.0",
+    "typescript": "^5.8.3",
+    "vercel": "^68.6.0"
+  },
+  "overrides": {
+    "joi": "17.13.9"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
